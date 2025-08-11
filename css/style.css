@@ -1,0 +1,550 @@
+html {
+    display: inline-table
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #f4e7bd;
+}
+
+h1, h2, h3, h4, h5, h6, span {
+    margin: 0px;
+    padding: 0px;
+}
+
+p {
+    float: left;
+    margin: 0;
+    padding: 0px;
+    font-family: Arial;
+    font-size: 12px;
+    color: #333;
+    line-height: 20px;
+}
+
+.clearfix {
+    clear: both;
+}
+
+img {
+    border: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.wrapper {
+    width: 1007px;
+    margin: 0 auto;
+}
+
+#header {
+    width: 100%;
+    float: left;
+    margin: 0px;
+    padding: 0px;
+    background: url(https://iafmonline.in/images/header_bg.png);
+    border-bottom: 5px solid #8f2f04;
+}
+
+    #header .wrapper a, #header .wrapper .topbanner {
+        float: left;
+    }
+
+#menu {
+    width: 100%;
+    height: 33px;
+    float: left;
+    margin: 0px 51px 0 0;
+    padding: 0px;
+    background: #8f2f04;
+}
+
+    #menu ul {
+        width: 100%;
+        float: left;
+        margin: 0px;
+        padding: 0px;
+    }
+
+        #menu ul li {
+            float: left;
+            padding: 0 0 5px 0;
+            margin: 0px;
+            display: block;
+            position: relative;
+        }
+
+            #menu ul li a.menu {
+                float: left;
+                margin: 0px;
+                padding: 7px 12px 0 12px;
+                font-family: Arial;
+                font-size: 13px;
+                font-weight: bold;
+                color: #fff;
+                text-align: center;
+                text-decoration: none;
+            }
+
+            #menu ul li:hover a.menu {
+                float: left;
+                margin: 0px;
+                padding: 6px 12px;
+                font-family: Arial;
+                font-size: 13px;
+                font-weight: bold;
+                color: #8f2f04;
+                text-align: center;
+                text-decoration: none;
+                background: #f4e7bd;
+                border-radius: 10px;
+            }
+
+ul.submenu {
+    display: none;
+    position: absolute;
+    top: 32px;
+    padding: 0 !important;
+    z-index: 99;
+}
+
+#menu ul li:hover ul.submenu {
+    display: block;
+    border: 1px solid #8f2f04;
+    width: 195px;
+    height: auto !important;
+}
+
+ul.submenu li {
+    float: left;
+    padding: 0 !important;
+}
+
+    ul.submenu li a {
+        text-decoration: none;
+        background: #8f2f04;
+        color: #fff;
+        padding: 8px 5px;
+        display: block;
+        font-family: Arial;
+        font-size: 13px;
+        font-weight: bold;
+        width: 185px;
+    }
+
+ul.submenu > li:hover a {
+    background: #f4e7bd;
+    color: #8f2f04;
+}
+
+ul.submenu ul {
+    display: none;
+    position: absolute;
+    left: 195px;
+    top: -1px;
+    padding: 0 !important;
+}
+#menu .submenu li .submenu li:hover ul.submenu_inner {
+    display: block;
+    border: 1px solid #8f2f04 !important;
+    width: 195px;
+    height: auto !important;
+}
+
+ul.submenu1.sub-inner {
+    border: 1px solid #8f2f04 !important;
+}
+.inner {
+    display: none !important;
+    padding-left: 2px !important;
+}
+
+ul.submenu li:hover .inner {
+    display: block !important;
+}
+
+ul.submenu li ul.submenu li:hover .inner1 {
+    display: block !important;
+}
+
+ul.inner > li a {
+    background: #8f2f04 !important;
+    color: #fff !important;
+}
+
+ul.inner > li:hover a {
+    background: #f4e7bd !important;
+    color: #8f2f04 !important;
+}
+
+ul.submenu li ul.submenu li:hover .sub-inner {
+    display: block !important;
+}
+
+ul.inner > li .submenu1 li a {
+    background: #8f2f04 !important;
+    color: #fff !important;
+}
+
+ul.inner > li .submenu1 li:hover a {
+    background: #f4e7bd !important;
+    color: #8f2f04 !important;
+}
+
+
+
+
+#ticker {
+    float: left;
+    width: 100%;
+    padding: 10px 0;
+    font-family: arial;
+    color: #8f2f04;
+    font-size: 13px;
+    font-weight: bold;
+    border-bottom: 1px dotted #888;
+}
+
+#homecontent {
+    width: 100%;
+    float: left;
+    margin: 30px 0;
+    padding: 0px;
+}
+
+#content {
+    width: 1004px;
+    float: none;
+    margin: 0 auto;
+    padding: 0px;
+}
+
+#contentleft {
+    width: 200px;
+    float: left;
+    margin: 0;
+    padding: 0 15px 33px 0;
+}
+
+    #contentleft p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    #contentleft a {
+        color: #0046e6;
+        font-size: 15px;
+        font-family: arial;
+    }
+
+    #contentleft ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+        #contentleft ul li {
+            padding-bottom: 10px;
+        }
+
+#contentmid p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    width: 100%;
+    text-align: justify;
+}
+
+.namaskar {
+    font-size: 16px !important;
+}
+
+#leftheading h4 {
+    width: 216px;
+    float: left;
+    margin: 0px;
+    padding: 0px;
+    font-family: Georgia;
+    font-size: 22px;
+    font-weight: normal;
+    color: #7e8901;
+}
+
+#contentleft h4, #contentmid h4 {
+    width: 100%;
+    float: left;
+    margin: 0 0 20px 0;
+    padding: 0 0 5px 0;
+    font-family: Georgia;
+    font-size: 25px;
+    font-weight: normal;
+    color: #8f2f04;
+    border-bottom: 2px dotted;
+}
+
+.persons {
+    float: left;
+    width: 360px;
+    border-left: 2px dotted #8f2f04;
+    padding-left: 15px;
+}
+
+.message {
+    float: left;
+    width: 355px;
+}
+
+#homecontent #contentmid {
+    width: 785px;
+    border-left: 2px dotted #8f2f04;
+    margin: 0;
+}
+
+#contentmid {
+    width: 100%;
+    float: left;
+    margin: 40px 0 40px;
+    padding: 0;
+}
+
+.watermark {
+    position: fixed;
+    text-align: center;
+    top: 50px;
+    width: 1004px;
+    z-index: -1;
+}
+
+.homebanner {
+    float: left;
+    text-align: right;
+    width: 393px;
+    padding-right: 15px;
+    margin-top: 10px;
+}
+
+.midheading {
+    float: left;
+    margin: 0px;
+    padding: 0px;
+    font-family: Georgia;
+    font-size: 28px;
+    color: #7e8901;
+}
+
+    .midheading h2 {
+        float: left;
+        margin: 0px;
+        padding: 0px;
+        font-family: Georgia;
+        font-size: 25px;
+        font-weight: normal;
+        color: #8f2f04;
+    }
+
+#projectbg {
+    width: 355px;
+    float: left;
+    margin: 10px 0 0 0;
+    padding: 0px;
+}
+
+#projectthumnail {
+    width: 130px;
+    height: 117px;
+    float: left;
+    margin: 0px;
+    padding: 0px;
+    border: solid 3px #ebd693;
+}
+
+#projecttxtblank {
+    width: 215px;
+    float: left;
+    padding: 2px 0 0 0;
+}
+
+#projecttxt {
+    width: 210px;
+    float: left;
+    margin: 0px;
+    padding: 0 0 0 10px;
+    font-family: Arial;
+    font-size: 14px;
+    color: #333 !important;
+}
+
+    #projecttxt a {
+        float: left;
+        color: #333;
+        font-weight: bold;
+        padding-top: 3px;
+    }
+
+.projectboldtxt {
+    float: left;
+    width: 100%;
+    margin-bottom: 3px;
+    font-family: Arial;
+    font-size: 15px;
+    font-weight: bold;
+    color: #0046e6;
+}
+
+/**** CONSTITUTION PAGE ****/
+#contentmid ul {
+    float: left;
+    margin: 0 0 10px 0;
+    padding: 0 0 0 38px;
+}
+
+#contentmid li {
+    float: left;
+    margin: 0;
+    padding: 0px;
+    font-family: Arial;
+    font-size: 14px;
+    color: #333;
+    line-height: 20px;
+    width: 100%;
+}
+
+#contentmid p.detail {
+    padding-left: 20px;
+}
+
+big {
+    font-family: Arial;
+    font-size: 16px;
+    color: #0046e6;
+    font-weight: bold;
+    margin: 10px 0;
+    float: left;
+    width: 100%;
+}
+
+.nomargin {
+    margin: 0 !important;
+}
+
+.editor img {
+    float: left;
+}
+
+.editor p {
+    float: left;
+    margin-left: 20px;
+    width: auto !important;
+}
+
+/**** PUBLICATION PAGE ****/
+.pdf {
+    float: left;
+    margin-bottom: 100px;
+    width: 100%;
+}
+
+    .pdf .attachedfiles a {
+        background: url(../images/pdf-icon.png) no-repeat scroll center 25px;
+        border: 1px solid #999;
+        float: left;
+        height: 40px;
+        margin: 0 20px 20px 0;
+        padding: 90px 0 0;
+        text-align: center;
+        font-family: arial;
+        width: 140px;
+        color: #333;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .pdf a:hover {
+        background: #fff url(../images/pdf-icon.png) no-repeat center 25px;
+        border: 1px solid #bbb;
+    }
+
+.year {
+    float: left;
+}
+
+.contactus p {
+    font-size: 15px !important;
+    margin-left: 10px;
+    margin-bottom: 0 !important;
+}
+
+.contactus .title {
+    color: #0046e6;
+    font-weight: bold;
+    margin: 0 0 10px 0 !important;
+}
+
+.contactus table td {
+    border: 1px solid #666;
+}
+
+/**** SITEMAP ****/
+#sitemap {
+    float: left;
+}
+
+#contentmid #sitemap ul {
+    float: none;
+}
+
+    #contentmid #sitemap ul li a {
+        color: #333;
+        font-weight: bold;
+    }
+
+    #contentmid #sitemap ul li ul li a {
+        font-weight: normal;
+    }
+
+/**** FOOTER ****/
+#footer {
+    width: 100%;
+    float: left;
+    margin: 0px;
+}
+
+    #footer p {
+        width: 100%;
+        float: left;
+        font-family: Arial;
+        font-size: 13px;
+        color: #fff;
+        text-align: center;
+        padding: 10px 0px;
+        background: #8d2c01;
+    }
+
+.bottom span {
+    float: left;
+    margin: 13px 0;
+    color: #000;
+    font-size: 14px;
+    font-family: arial;
+}
+
+    .bottom span a {
+        color: #000;
+    }
+
+        .bottom span a:hover {
+            color: #8f2f04;
+            text-decoration: underline;
+        }
+
+.wrapper.bottom br {
+    margin-bottom: 10px;
+}
+
+.counter {
+    float: right;
+    text-align: right;
+    margin: 15px 0;
+}
